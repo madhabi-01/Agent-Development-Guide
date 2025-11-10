@@ -1,0 +1,26 @@
+# Requirements for AI Tool Agent Implementation
+# Based on the documentation requirements
+
+# Core AI/ML Libraries
+langchain>=0.1.0
+langchain-openai>=0.0.1
+langgraph>=0.0.40
+openai>=1.0.0
+
+# Tools and Utilities
+tavily-python>=0.3.0
+python-dotenv>=1.0.0
+requests>=2.25.0
+
+# Deployment and Serving
+fastapi>=0.104.0
+uvicorn>=0.24.0
+pydantic>=2.0.0
+
+# Memory and Storage
+chromadb>=0.4.0
+numpy>=1.21.0
+
+# Development
+pytest>=7.0.0
+black>=23.0.0
